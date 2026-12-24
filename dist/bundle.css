@@ -260,6 +260,12 @@ header {
   margin-left: 4px;
 }
 
+.slides-link::after {
+  font-family: "Font Awesome 5 Free";
+  content: "\f1c4";
+  margin-left: 4px;
+}
+
 .github-link::after {
   font-family: "Font Awesome 5 Brands";
   font-weight: 400;
